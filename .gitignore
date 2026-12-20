@@ -1,0 +1,9 @@
+/*
+!/.gitignore
+!/README.md
+!/LICENSE
+!/AGENTS.md
+!/install.sh
+!/monitor.py
+!/quotas.py
+!/test_monitor.py
